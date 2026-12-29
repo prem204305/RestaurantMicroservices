@@ -1,0 +1,39 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Local databases
+*.mdf
+*.ldf
+*.sqlite
+*.db
+
+# Logs and temporary files
+*.log
+[Tt]emp/
+[Tt]mp/
+
+# Environment and local secrets
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+
+# Publish output
+publish/
+
+# OS files
+.DS_Store
+Thumbs.db

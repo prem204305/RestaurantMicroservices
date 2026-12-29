@@ -1,0 +1,13 @@
+@OrderService_HostAddress = http://localhost:5264
+
+GET {{OrderService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+POST https://localhost:7035/api/orders/1/payments
+Content-Type: application/json
+
+{
+  "paymentMethod": "UPI"
+}
+

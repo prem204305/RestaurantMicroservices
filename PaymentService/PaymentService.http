@@ -1,0 +1,13 @@
+### Initiate Payment
+POST https://localhost:7098/api/payments
+Content-Type: application/json
+
+{
+  "orderId": 1,
+  "amount": 700,
+  "paymentMethod": "UPI"
+}
+
+### Get Payment
+GET https://localhost:7098/api/payments/1
+Accept: application/json
